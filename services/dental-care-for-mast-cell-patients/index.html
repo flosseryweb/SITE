@@ -1188,6 +1188,7 @@ a.svl{text-decoration-line:underline}
   .reel-v{width:clamp(300px,28vw,380px)}
 }
 </style>
+<script src="/assets/gtag.js"></script>
 </head>
 <body>
 <header class="site" id="hdr">
@@ -2456,8 +2457,8 @@ a.svl{text-decoration-line:underline}
   }
   // V1.9: cookie banner and a Privacy and cookie notice (a draft for the practice's attorney or compliance contact; nothing here is wired to real tracking)
   var LG_KEY = 'flossery-cookie-choice';
-  function lgGet() { try { return sessionStorage.getItem(LG_KEY); } catch (e) { return window.__lg || null; } }
-  function lgSet(v) { window.__lg = v; try { sessionStorage.setItem(LG_KEY, v); } catch (e) {} }
+  function lgGet() { try { return localStorage.getItem(LG_KEY); } catch (e) { return window.__lg || null; } }
+  function lgSet(v) { window.__lg = v; try { localStorage.setItem(LG_KEY, v); } catch (e) {} if (window.flosseryConsent) window.flosseryConsent(v); }
   function legal() {
     if (document.getElementById('lgD')) return;
     var d = document.createElement('dialog'); d.id = 'lgD'; d.setAttribute('aria-labelledby', 'lgT');
@@ -2480,7 +2481,7 @@ a.svl{text-decoration-line:underline}
       '<tr><th>Advertising</th><td>Let us measure whether our Google ads lead to a call, a booking or a form. Only with your OK.</td></tr></tbody></table>' +
       '<p>You can change your choice at any time with the “Privacy &amp; cookies” link at the bottom of every page.</p>' +
       '<div class="lg-a" style="display:flex;flex-wrap:wrap;gap:10px"><button type="button" class="btn btn-line" data-lg="essential">Essential only</button><button type="button" class="btn btn-pri" data-lg="all">Accept all</button></div>' +
-      '<p class="lg-note"><b>Mockup note.</b> This is draft wording for your attorney or compliance contact to review before launch. The buttons here only record a choice for this preview; on the real site they must control the Google tag and any other tracking.</p></div>';
+    '</div>';
     document.body.appendChild(d);
     var b = document.createElement('div'); b.id = 'lgB'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Cookie notice'); b.hidden = !!lgGet();
     b.innerHTML = '<p>We use cookies to keep this site working and, only if you agree, to see how it is used and which ads help patients find us. <button type="button" class="lg-open">Read our privacy and cookie notice</button></p>' +
