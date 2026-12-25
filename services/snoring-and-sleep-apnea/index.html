@@ -1261,6 +1261,7 @@ a.svl{text-decoration-line:underline}
         <ul class="rel-l"><li><a href="/services/functional-orthodontics/">Functional Orthodontics</a></li><li><a href="/services/airway-improvement/">Airway Improvement</a></li><li><a href="/services/myofunctional-therapy/">Myofunctional Therapy</a></li><li><a href="/services/tongue-tie-release/">Tongue Tie Release</a></li></ul>
       </div></section>
       <section class="sec bg-ivory rpt"><div class="wrap"><p class="eyebrow">Free special report</p><h2>The dangers of snoring and sleep apnea</h2><p class="body">Add your email below and we will send it to you.</p><button class="btn btn-pri" type="button" data-nl="1">Get the report</button></div></section>
+      <section class="sec bg-ivory rpt quiz-cta"><div class="wrap"><p class="eyebrow">Free 2-minute quiz</p><h2>Could poor sleep be affecting your health?</h2><p class="body">Answer 12 short questions to see which areas of your health may be worth a closer look. It is not a diagnosis, and it takes about two minutes.</p><a class="btn btn-pri" href="https://lovable.dev/preview/Mm4DHf994G8VVZkApHAsMyibr8R9oq5M" target="_blank" rel="noopener">Take the quiz</a></div></section>
       <section class="sec invite bg-stone"><div class="wrap g12"><h2>Let’s start a conversation.</h2><div class="act"><a class="btn btn-pri" href="https://form.jotform.com/263441305960050" target="_blank" rel="noopener noreferrer">Book a Consultation</a><a class="more" href="tel:7818940500"><span>or call 781-894-0500</span></a></div></div></section></main>
 <section class="bk" id="book" aria-labelledby="bk-h"></section>
 <section class="nl" id="newsletter" aria-labelledby="nl-h"></section>
@@ -1732,6 +1733,7 @@ a.svl{text-decoration-line:underline}
         <ul class="rel-l">${rel.map(n => `<li><a href="${svcHref(n)}">${esc(n)}</a></li>`).join('')}</ul>
       </div></section>
       ${(V13.reports || {})[name] != null ? `<section class="sec bg-ivory rpt"><div class="wrap"><p class="eyebrow">Free special report</p><h2>${esc((V13.newsletter.reports[V13.reports[name]] || '').replace(/^Special report: /, ''))}</h2><p class="body">Add your email below and we will send it to you.</p><button class="btn btn-pri" type="button" data-nl="${V13.reports[name]}">Get the report</button></div></section>` : ''}
+      ${name === 'Snoring and Sleep Apnea' ? `<section class="sec bg-ivory rpt quiz-cta"><div class="wrap"><p class="eyebrow">Free 2-minute quiz</p><h2>Could poor sleep be affecting your health?</h2><p class="body">Answer 12 short questions to see which areas of your health may be worth a closer look. It is not a diagnosis, and it takes about two minutes.</p><a class="btn btn-pri" href="https://lovable.dev/preview/Mm4DHf994G8VVZkApHAsMyibr8R9oq5M" target="_blank" rel="noopener">Take the quiz</a></div></section>` : ''}
       ${invite()}`;
   }
   // Full text of a treatment's page, for search
