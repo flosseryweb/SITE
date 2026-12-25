@@ -59,8 +59,8 @@
       body: 'Occasional news from The Flossery. Ask for either of our special reports and we’ll send it to you.',
       reports: ['Special report: How gum disease affects your overall health', 'Special report: The dangers of snoring and sleep apnea'],
       cta: 'Subscribe',
-      done: 'Thank you. You’re on the list.',
-      note: 'Preview: on the real site this goes to the practice’s Mailchimp list.',
+      done: 'Thank you. If you’re new to our list, please check your email for a confirmation message.',
+      note: 'If you don’t see it within a few minutes, check your spam folder.',
     },
     // Client: "We lost … the Abu Dhabi page". Not found on myflossery.com (live, or in the Internet Archive since 2020).
     abuDhabi: {

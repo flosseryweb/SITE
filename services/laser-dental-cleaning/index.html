@@ -2292,6 +2292,7 @@ a.svl{text-decoration-line:underline}
           <div class="nl-row"><label class="fl" for="nl-first"><span>First name</span><input id="nl-first" name="first" type="text" autocomplete="given-name"></label><label class="fl" for="nl-last"><span>Last name</span><input id="nl-last" name="last" type="text" autocomplete="family-name"></label></div>
           <fieldset class="ckg"><legend class="sr">Also send me (optional)</legend>${(NL.reports || []).map((r, i) => `<label class="ck"><input type="checkbox" name="report" value="${i}">${esc(r)}</label>`).join('')}</fieldset>
           <p class="f-err" id="nlErr" role="alert" hidden>Please enter a valid email address.</p>
+          <p class="nl-note">By subscribing, you agree to receive emails from The Flossery. You can unsubscribe at any time. Please don’t include health details.</p>
           <button class="btn btn-pri" type="submit">${esc(NL.cta || 'Subscribe')}</button>
         </form>
         <div class="nl-done" id="nlDone" role="status" hidden><p class="it">${esc(NL.done || '')}</p><p class="nl-note">${esc(NL.note || '')}</p></div>
@@ -2302,6 +2303,10 @@ a.svl{text-decoration-line:underline}
       e.preventDefault();
       if (!ok()) { err.hidden = false; em.setAttribute('aria-invalid', 'true'); em.focus(); return; }
       f.hidden = true; document.getElementById('nlDone').hidden = false;
+      (function () { var fr = document.createElement('iframe'); fr.name = 'mcframe'; fr.hidden = true; fr.setAttribute('aria-hidden', 'true'); document.body.appendChild(fr);
+        var m = document.createElement('form'); m.method = 'post'; m.target = 'mcframe'; m.action = 'https://myflossery.us6.list-manage.com/subscribe/post?u=e618bb05fb2a84cff7df119b0&id=de832ccfa8&f_id=00d254e5f0';
+        [['EMAIL', em.value.trim()], ['FNAME', (document.getElementById('nl-first') || {}).value || ''], ['LNAME', (document.getElementById('nl-last') || {}).value || ''], ['b_e618bb05fb2a84cff7df119b0_de832ccfa8', '']].forEach(function (p) { var i = document.createElement('input'); i.type = 'hidden'; i.name = p[0]; i.value = p[1]; m.appendChild(i); });
+        document.body.appendChild(m); m.submit(); setTimeout(function () { m.remove(); fr.remove(); }, 10000); })();
     });
     em.addEventListener('input', () => { if (!err.hidden && ok()) { err.hidden = true; em.removeAttribute('aria-invalid'); } });
   }
