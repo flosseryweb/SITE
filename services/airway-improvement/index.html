@@ -1723,7 +1723,7 @@ a.svl{text-decoration-line:underline}
         <ul class="rel-l">${rel.map(n => `<li><a href="${svcHref(n)}">${esc(n)}</a></li>`).join('')}</ul>
       </div></section>
       ${(V13.reports || {})[name] != null ? `<section class="sec bg-ivory rpt"><div class="wrap"><p class="eyebrow">Free special report</p><h2>${esc((V13.newsletter.reports[V13.reports[name]] || '').replace(/^Special report: /, ''))}</h2><p class="body">Add your email below and we will send it to you.</p><button class="btn btn-pri" type="button" data-nl="${V13.reports[name]}">Get the report</button></div></section>` : ''}
-      ${name === 'Snoring and Sleep Apnea' ? `<section class="sec bg-ivory rpt quiz-cta"><div class="wrap"><p class="eyebrow">Free 2-minute quiz</p><h2>Could poor sleep be affecting your health?</h2><p class="body">Answer 12 short questions to see which areas of your health may be worth a closer look. It is not a diagnosis, and it takes about two minutes.</p><a class="btn btn-pri" href="https://lovable.dev/preview/Mm4DHf994G8VVZkApHAsMyibr8R9oq5M" target="_blank" rel="noopener">Take the quiz</a></div></section>` : ''}
+      ${name === 'Snoring and Sleep Apnea' ? `<section class="sec bg-ivory rpt quiz-cta"><div class="wrap"><p class="eyebrow">Free 2-minute quiz</p><h2>Could poor sleep be affecting your health?</h2><p class="body">Answer 12 short questions to see which areas of your health may be worth a closer look. It is not a diagnosis, and it takes about two minutes.</p><a class="btn btn-pri" href="https://flossery-quiz.lovable.app/" target="_blank" rel="noopener">Take the quiz</a></div></section>` : ''}
       ${invite()}`;
   }
   // Full text of a treatment's page, for search
