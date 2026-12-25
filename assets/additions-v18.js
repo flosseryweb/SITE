@@ -8,7 +8,7 @@
   const T = window.TESTIMONIALS;
   // V1.9 (client, Dec 11): only "Book a discovery call" goes to Setmore; every other "Book a consultation" / "Contact us" button opens the Jotform.
   const D = window.FLOSSERY;
-  D.book = 'https://form.jotform.com/263441305960050';   // the Contact form, behind every other Book button
+  D.book = '#contact';   // every Book button opens the Contact page, which has the Jotform embedded
   const ORTHO = 'Functional Orthodontics';
   [['o1', 'Smile alignment'], ['o2', 'Smile alignment'], ['o3', 'Smile alignment'],
    ['o4', 'A younger patient’s smile alignment'], ['o5', 'A child’s smile alignment']]

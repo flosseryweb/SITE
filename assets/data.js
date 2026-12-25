@@ -10,7 +10,7 @@ window.FLOSSERY = {
   address: ['77 Rumford Ave, Suite 8', 'Waltham, MA 02453'],
   moved: 'We have moved. Our new address is 77 Rumford Ave, Suite 8, Waltham MA 02453.',
   hours: [['Monday–Thursday', '8am–4pm'], ['Friday', '8am–2pm'], ['Saturday–Sunday', 'Closed']],
-  book: 'https://form.jotform.com/263441305960050',
+  book: '#contact',
   virtual: 'https://doxy.me/dryasminchebbi',
   guide: 'https://www.myflossery.com/client/FlosseryNewPatientGuide.pdf',
   forms: 'https://www.myflossery.com/registration-forms/',
