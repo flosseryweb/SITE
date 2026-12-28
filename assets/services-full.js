@@ -3331,7 +3331,7 @@ window.SERVICES_FULL = {
    },
    {
     "t": "p",
-    "x": "At The Flossery, we believe true aesthetics should support the body's natural ability to heal, regenerate, and age gracefully. That's why we're excited to welcome Candace Rodrigues, our regenerative aesthetics nurse, whose unique background in both nursing and aesthetics allows her to deliver treatments that enhance your natural beauty without relying on traditional fillers or neurotoxins. Our approach focuses on restoring healthy tissue function, stimulating collagen production, and creating subtle, refreshed results that still look like you."
+    "x": "At The Flossery, we believe true aesthetics should support the body's natural ability to heal, regenerate, and age gracefully. That's why we're excited to welcome Candace Rodrigues, our regenerative aesthetics nurse, whose unique background in both nursing and aesthetics allows her to deliver treatments that enhance your natural beauty without relying on injections. Our approach focuses on restoring healthy tissue function, stimulating collagen production, and creating subtle, refreshed results that still look like you."
    },
    {
     "t": "p",
@@ -3339,7 +3339,7 @@ window.SERVICES_FULL = {
    },
    {
     "t": "p",
-    "x": "For patients seeking additional rejuvenation, we also offer PRF (Platelet-Rich Fibrin) and PRP (Platelet-Rich Plasma) treatments. By using your body's own growth factors, these therapies can help improve under-eye hollows, soften marionette lines, enhance skin quality, and support overall facial renewal. Because these treatments are derived from your own blood, they provide a natural option for patients who prefer biologic therapies over synthetic fillers."
+    "x": "For patients seeking additional rejuvenation, we also offer PRF (Platelet-Rich Fibrin) and PRP (Platelet-Rich Plasma) treatments. By using your body's own growth factors, these therapies can help improve under-eye hollows, soften marionette lines, enhance skin quality, and support overall facial renewal. Because these treatments are derived from your own blood, they provide a natural option for patients who prefer biologic therapies over synthetic options."
    },
    {
     "t": "p",

@@ -145,7 +145,7 @@ window.SEO = {
  },
  "svc/regenerative-aesthetics": {
   "t": "Regenerative Aesthetics in Waltham, MA | The Flossery",
-  "d": "Regenerative aesthetics in Waltham: laser and PRF treatments that help your skin rebuild itself. No Botox. No fillers."
+  "d": "Regenerative aesthetics in Waltham: laser and PRF treatments that help your skin rebuild itself. No injectables. Just your own biology."
  },
  "svc/head-and-neck-cancer-patients": {
   "t": "Head and Neck Cancer Patients in Waltham, MA | The Flossery",

@@ -69,7 +69,7 @@
 
   const aes = [
     { t: 'h2', x: 'A different way to age well' },
-    { t: 'p', x: 'Most cosmetic treatments work by freezing muscles or adding filler. Ours work by **encouraging your own tissue to renew itself**, supporting collagen, skin quality, and healthy-looking tone and texture.' },
+    { t: 'p', x: 'Most cosmetic treatments work by relaxing muscles or adding volume. Ours work by **encouraging your own tissue to renew itself**, supporting collagen, skin quality, and healthy-looking tone and texture.' },
     { t: 'p', x: 'The results are subtle by design: refreshed, rested, and still unmistakably you.' },
     { t: 'p', x: 'It’s the same philosophy as everything we do at The Flossery: support the body’s natural ability to heal, use what fits the individual, and think long-term.' },
 
@@ -77,7 +77,7 @@
     { t: 'h3', x: 'Fotona SmoothLase®: firmer, smoother skin' },
     { t: 'p', x: 'Laser energy gently stimulates collagen remodeling to help firm skin, soften fine lines, and improve texture, without injections.' },
     { t: 'h3', x: 'Fotona LipLase®: fuller-looking lips' },
-    { t: 'p', x: 'A filler-free option for patients who want fuller-looking lips while keeping a natural shape.' },
+    { t: 'p', x: 'An injection-free option for patients who want fuller-looking lips while keeping a natural shape.' },
     { t: 'h3', x: 'PRF (Platelet-Rich Fibrin): your own growth factors' },
     { t: 'p', x: 'Made from a small sample of your blood, PRF concentrates your body’s own healing proteins and is used to support skin quality and soften areas like under-eye hollows and marionette lines. Because it’s made from you, it’s an option for people who want to avoid synthetic products.' },
     { t: 'h3', x: 'PRP (Platelet-Rich Plasma)' },
@@ -111,7 +111,7 @@
 
     { t: 'h2', x: 'Why choose The Flossery?' },
     { t: 'ul', items: [
-      { b: 'Filler-free and neurotoxin-free, by design', x: 'Our whole approach is built on your own biology.' },
+      { b: 'Injection-free, by design', x: 'Our whole approach is built on your own biology.' },
       { b: 'Nurse-led care', x: 'Treatments are provided by a registered nurse with clinical and aesthetic training.' },
       { b: 'Natural-looking results', x: 'Refreshed, never overdone.' },
       { b: 'Whole-person philosophy', x: 'Skin reflects health, sleep, stress, and inflammation, and we look at the bigger picture.' },
@@ -127,7 +127,7 @@
     { t: 'cta', x: 'Book Your Free Consultation' },
 
     { t: 'h2', x: 'Frequently asked questions' },
-    ...faq('Why no Botox or fillers?', 'We focus on regenerative approaches that support your skin’s own biology. Botox and fillers work differently, and some people prefer them. If we think another option would serve you better, we’ll tell you honestly.'),
+    ...faq('Why a regenerative approach?', 'We focus on regenerative approaches that support your skin’s own biology. Other cosmetic options work differently, and some people prefer them. If we think another option would serve you better, we’ll tell you honestly.'),
     ...faq('Is PRF safe?', 'It’s made from your own blood, which lowers the risk of allergic reaction. As with any procedure, there are possible side effects such as bruising, swelling, or infection, and Candace will review them with you.'),
     ...faq('Is the consultation really free?', 'Yes, with no obligation.'),
 
@@ -143,7 +143,7 @@
   });
   SF['Regenerative Aesthetics'] = Object.assign({}, SF['Regenerative Aesthetics'], {
     banner: 'Natural Rejuvenation. Beautifully You.',
-    h1: 'Regenerative aesthetics in Waltham: laser and PRF treatments that help your skin rebuild itself. No Botox. No fillers.',
+    h1: 'Regenerative aesthetics in Waltham: laser and PRF treatments that help your skin rebuild itself. No injectables. Just your own biology.',
     cta: 'Book Your Free Consultation',
     rnote: 'Photos shared with patient permission. Results vary.',
     ig: 'https://www.instagram.com/the_flossery/',
