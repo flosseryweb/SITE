@@ -115,7 +115,7 @@
           <p class="body">With a foundation in Harvard dental education and more than a decade of advanced training in airway health, facial development, and jaw function, Dr. Chebbi brings a different perspective to oral healthcare in Abu Dhabi.</p>
           <p class="body"><b>Because a healthy smile begins long before the teeth are straight.</b></p>
         </div>
-        <div class="abu-act"><a class="btn btn-pri" href="${FORM}" target="_blank" rel="noopener">Book a consultation</a><a class="more" href="${WA}" target="_blank" rel="noopener"><span>WhatsApp</span></a><a class="more" href="mailto:${MAIL}"><span>Email</span></a></div>
+        <div class="abu-act"><a class="btn btn-pri" href="${FORM}" target="_blank" rel="noopener">Book a consultation</a><a class="more" href="${WA}" target="_blank" rel="noopener"><span>WhatsApp</span></a><a class="more" href="mailto:${MAIL}"><span>Email</span></a></div><p class="fm-n abu-loc" style="margin-top:14px">Looking for care in Waltham, MA? <a href="/contact/">Book with our Waltham team</a>.</p>
       </div></section>
 
       <section class="sec bg-ivory" id="abu"><div class="wrap">
@@ -210,7 +210,7 @@
           <div><dt>Email</dt><dd><a href="mailto:${MAIL}">${MAIL}</a></dd></div>
           <div><dt>Location</dt><dd>Abu Dhabi, United Arab Emirates</dd></div>
         </dl>
-        <div class="fm fm-embed" id="abu-form"><h2>Send an enquiry.</h2><p class="body">Tell us a little about you and what you're interested in, and Dr. Yasmin's team in Abu Dhabi will be in touch by WhatsApp, phone or email.</p><p class="fm-n">Please don't include health or medical details. We only need to know generally what you're interested in.</p><iframe id="jfForm" title="Abu Dhabi enquiry with The Flossery" src="${FORM}" loading="lazy" allow="geolocation; microphone; camera" style="width:100%;min-height:760px;border:0;display:block" scrolling="no"></iframe><p class="fm-n">If the form doesn't load, message us on <a href="https://wa.me/971562288379" target="_blank" rel="noopener">WhatsApp</a> or <a href="${FORM}" target="_blank" rel="noopener">open it in a new tab</a>.</p></div>
+        <div class="fm fm-embed" id="abu-form"><h2>Send an enquiry.</h2><p class="fm-n" style="font-weight:600">This form is for Dr. Yasmin's practice in Abu Dhabi. In Massachusetts? <a href="/contact/">Book with our Waltham team instead</a>.</p><p class="body">Tell us a little about you and what you're interested in, and Dr. Yasmin's team in Abu Dhabi will be in touch by WhatsApp, phone or email.</p><p class="fm-n">Please don't include health or medical details. We only need to know generally what you're interested in.</p><iframe id="jfForm" title="Abu Dhabi enquiry with The Flossery" src="${FORM}" loading="lazy" allow="geolocation; microphone; camera" style="width:100%;min-height:760px;border:0;display:block" scrolling="no"></iframe><p class="fm-n">If the form doesn't load, message us on <a href="https://wa.me/971562288379" target="_blank" rel="noopener">WhatsApp</a> or <a href="${FORM}" target="_blank" rel="noopener">open it in a new tab</a>.</p></div>
         <p class="abu-end">Supporting healthier breathing, balanced facial development, and lifelong oral function.</p>
       </div></section>`;
     },
