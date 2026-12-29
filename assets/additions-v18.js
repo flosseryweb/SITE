@@ -210,7 +210,7 @@
           <div><dt>Email</dt><dd><a href="mailto:${MAIL}">${MAIL}</a></dd></div>
           <div><dt>Location</dt><dd>Abu Dhabi, United Arab Emirates</dd></div>
         </dl>
-        <p class="body" style="margin-top:18px">Prefer to write? <a href="${FORM}" target="_blank" rel="noopener">Send an enquiry</a> and we will reply by email. Please do not include health details; just tell us generally what you are interested in.</p>
+        <div class="fm fm-embed" id="abu-form"><h2>Send an enquiry.</h2><p class="body">Tell us a little about you and what you're interested in, and Dr. Yasmin's team in Abu Dhabi will be in touch by WhatsApp, phone or email.</p><p class="fm-n">Please don't include health or medical details. We only need to know generally what you're interested in.</p><iframe id="jfForm" title="Abu Dhabi enquiry with The Flossery" src="${FORM}" loading="lazy" allow="geolocation; microphone; camera" style="width:100%;min-height:760px;border:0;display:block" scrolling="no"></iframe><p class="fm-n">If the form doesn't load, message us on <a href="https://wa.me/971562288379" target="_blank" rel="noopener">WhatsApp</a> or <a href="${FORM}" target="_blank" rel="noopener">open it in a new tab</a>.</p></div>
         <p class="abu-end">Supporting healthier breathing, balanced facial development, and lifelong oral function.</p>
       </div></section>`;
     },

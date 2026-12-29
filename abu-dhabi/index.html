@@ -1375,7 +1375,7 @@ a.svl{text-decoration-line:underline}
           <div><dt>Email</dt><dd><a href="mailto:dryasminabudhabi@gmail.com">dryasminabudhabi@gmail.com</a></dd></div>
           <div><dt>Location</dt><dd>Abu Dhabi, United Arab Emirates</dd></div>
         </dl>
-        <p class="body" style="margin-top:18px">Prefer to write? <a href="https://form.jotform.com/263441881341052" target="_blank" rel="noopener noreferrer">Send an enquiry</a> and we will reply by email. Please do not include health details; just tell us generally what you are interested in.</p>
+        <div class="fm fm-embed" id="abu-form"><h2>Send an enquiry.</h2><p class="body">Tell us a little about you and what you're interested in, and Dr. Yasmin's team in Abu Dhabi will be in touch by WhatsApp, phone or email.</p><p class="fm-n">Please don't include health or medical details. We only need to know generally what you're interested in.</p><iframe id="jfForm" title="Abu Dhabi enquiry with The Flossery" src="https://form.jotform.com/263441881341052" loading="lazy" allow="geolocation; microphone; camera" style="width:100%;min-height:760px;border:0;display:block" scrolling="no"></iframe><p class="fm-n">If the form doesn't load, message us on <a href="https://wa.me/971562288379" target="_blank" rel="noopener">WhatsApp</a> or <a href="https://form.jotform.com/263441881341052" target="_blank" rel="noopener">open it in a new tab</a>.</p></div>
         <p class="abu-end">Supporting healthier breathing, balanced facial development, and lifelong oral function.</p>
       </div></section></main>
 <section class="bk" id="book" aria-labelledby="bk-h"></section>
@@ -2521,7 +2521,7 @@ a.svl{text-decoration-line:underline}
       wireBA(document.getElementById('app'));
       wireRows(document.getElementById('app'));
       curVid = null;
-      if (pid === 'contact' && !window.__jfH) { window.__jfH = 1; window.addEventListener('message', function (e) { if (typeof e.data !== 'string' || e.origin.indexOf('jotform.com') < 0) return; var m = e.data.match(/^setHeight:(\d+)/); var f = document.getElementById('jfForm'); if (m && f) f.style.height = (parseInt(m[1], 10) + 20) + 'px'; }); }
+      if ((pid === 'contact' || pid === 'abu-dhabi') && !window.__jfH) { window.__jfH = 1; window.addEventListener('message', function (e) { if (typeof e.data !== 'string' || e.origin.indexOf('jotform.com') < 0) return; var m = e.data.match(/^setHeight:(\d+)/); var f = document.getElementById('jfForm'); if (m && f) f.style.height = (parseInt(m[1], 10) + 20) + 'px'; }); }
       setOver();
       const sec = take(SK);
       if (sec) setTimeout(() => { jump(sec, true); const y = scrollY; setTimeout(() => { if (Math.abs(scrollY - y) < 4) jump(sec, true); }, 450); }, 30);
