@@ -125,6 +125,10 @@ window.SERVICES = {
   "slug": "smile-makeovers",
   "text": "Dr. Yasmin Chebbi and her team encourage patients to bring their cosmetic concerns to her practice and learn about unique, customized treatment options for a smile makeover."
  },
+ "Biological Dentistry": {
+  "slug": "biological-dentistry",
+  "text": "Biological dentistry looks at your whole body, not just your teeth. Learn how we use biocompatible materials, testing and gentle, minimally invasive care in Waltham, MA."
+ },
  "Regenerative Aesthetics": {
   "slug": "regenerative-aesthetics",
   "text": "At The Flossery, we believe true aesthetics should support the body's natural ability to heal, regenerate, and age gracefully."

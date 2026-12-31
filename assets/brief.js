@@ -40,7 +40,7 @@ window.BRIEF = {
     { id: 'smile', name: 'Smile', line: 'Thoughtful dentistry and healthy smiles.', img: 'office-dental.jpg',
       groups: [
         { name: 'General & Preventive Dentistry', items: ['General Dentistry', 'Holistic Dental Cleanings', 'Periodontal Gum Therapy', 'Perio Protect Therapy', 'Laser Dental Cleaning', 'Emergency Dentistry', 'Senior Care'] },
-        { name: 'Biological & Minimally Invasive Dentistry', items: ['Minimally Invasive Dentistry', 'Amalgam Filling Removal', 'Ozone Therapy', 'Vital Pulp Therapy', 'Picasso Laser Treatment'] },
+        { name: 'Biological & Minimally Invasive Dentistry', items: ['Biological Dentistry', 'Minimally Invasive Dentistry', 'Amalgam Filling Removal', 'Ozone Therapy', 'Vital Pulp Therapy', 'Picasso Laser Treatment'] },
         { name: 'Ceramic Implants & Restorative Care', items: ['Ceramic Dental Implants', 'Dental Extractions'] },
         { name: 'Cosmetic & Regenerative Dentistry', items: ['Teeth Whitening', 'Laser Teeth Whitening', 'Smile Makeovers'] },
         { name: 'Pediatric Dentistry', items: ['Pediatric Dentistry'] },

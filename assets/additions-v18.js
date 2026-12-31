@@ -216,3 +216,82 @@
     },
   };
 })();
+
+/* Biological Dentistry: the overall page, written from the practice's own pages (biocompatibility, SMART amalgam removal,
+   ceramic implants, oral microbiome testing, ozone, PRF, FDOJ, minimally invasive dentistry). No new medical claims. */
+(function () {
+  const SF = window.SERVICES_FULL = window.SERVICES_FULL || {};
+  const words = bl => bl.reduce((n, b) => n + (b.items ? b.items.map(i => (i.b || '') + ' ' + i.x).join(' ') : (b.b || '') + ' ' + (b.x || '')).split(/\s+/).filter(Boolean).length, 0);
+  const faq = (q, a) => [{ t: 'h3', x: q }, { t: 'p', x: a }];
+  const bio = [
+    { t: 'p', x: 'At The Flossery, biological dentistry means **caring for the whole person, not just the tooth.** Your mouth is part of your body, and what happens in one can affect the other. So we look at the materials that go into your mouth, the bacteria that live there, and how your teeth, jaw, and airway work together.' },
+
+    { t: 'h2', x: 'What is biological dentistry?' },
+    { t: 'p', x: 'You may also hear it called functional, bio-integrative, or holistic dentistry. These approaches share one idea: **the body works as one system, and a healthy body needs a healthy mouth.** Research has linked bacteria in the mouth to inflammation elsewhere in the body, so we pay attention to your overall health, not only to your next filling.' },
+    { t: 'p', x: 'It is still real dentistry. We diagnose, treat, and restore teeth. The difference is how we choose materials and treatments, and how much of your whole health we consider along the way.' },
+
+    { t: 'h2', x: 'How our approach is different' },
+    { t: 'ul', items: [
+      { b: 'Materials chosen for you', x: 'Everyone reacts differently to dental materials. We can test for biocompatibility before treatment so the products we use are a better fit for your body.' },
+      { b: 'Root causes, not just symptoms', x: 'We look at why a problem started, including your oral bacteria, bite, airway, and inflammation, so we can treat the cause.' },
+      { b: 'Gentle and minimally invasive', x: 'We aim to protect healthy tooth structure, support prevention, and use the least invasive option that works.' },
+      { b: 'Protocols built for safety', x: 'From our mercury-safe amalgam removal to our air purification, our methods are designed to protect you and our team.' },
+      { b: 'One connected team', x: 'Dentistry, airway care, orthodontics, and chiropractic care work together under one roof.' },
+    ] },
+
+    { t: 'h2', x: 'What biological dentistry includes at The Flossery' },
+    { t: 'ul', items: [
+      { b: 'Personalized biocompatibility testing', x: 'a non-invasive Bioscan to help match dental materials to your body before treatment.' },
+      { b: 'SMART amalgam filling removal', x: 'a Safe Mercury Amalgam Removal Technique protocol with a rubber dam, air purification, high-speed vacuum, and support for you before and after.' },
+      { b: 'Ceramic (zirconia) implants', x: 'a metal-free option for replacing missing teeth, which matches natural tooth color and attracts less plaque.' },
+      { b: 'Oral microbiome testing', x: 'a simple saliva test that measures the bacteria in your mouth so we can personalize your home care and your treatment.' },
+      { b: 'Ozone therapy', x: 'used alongside treatment to disinfect and support healing, for example before a filling or after an extraction.' },
+      { b: 'PRF and regenerative dentistry', x: 'healing support made from your own blood, used in extractions, implants, and other procedures.' },
+      { b: 'FDOJ evaluation and care', x: 'we use 3D imaging to look for areas of unhealed jawbone, often where a tooth was removed, and clean them out with a biological protocol.' },
+      { b: 'Minimally invasive care', x: 'prevention, re-mineralization, and conservative repairs that keep as much healthy tooth as possible.' },
+    ] },
+
+    { t: 'h2', x: 'Explore each treatment' },
+    { t: 'link', x: 'Personalized Biocompatibility', to: 'Personalized Biocompatibility' },
+    { t: 'link', x: 'Amalgam Filling Removal', to: 'Amalgam Filling Removal' },
+    { t: 'link', x: 'Ceramic Dental Implants', to: 'Ceramic Dental Implants' },
+    { t: 'link', x: 'Oral Microbiome Testing', to: 'Oral Microbiome Testing' },
+    { t: 'link', x: 'Ozone Therapy', to: 'Ozone Therapy' },
+    { t: 'link', x: 'Regenerative Dentistry', to: 'Regenerative Dentistry' },
+    { t: 'link', x: 'FDOJ (Fatty Degeneration of the Jaw)', to: 'FDOJ (Fatty Degeneration of the Jaw)' },
+    { t: 'link', x: 'Minimally Invasive Dentistry', to: 'Minimally Invasive Dentistry' },
+
+    { t: 'h2', x: 'Who it may be right for' },
+    { t: 'ul', items: [
+      { x: 'People who want to avoid metals or certain materials in their mouth' },
+      { x: 'People who want to understand why they keep having gum, cavity, or sensitivity problems' },
+      { x: 'Anyone planning an implant, a crown, or other restorative work' },
+      { x: 'Patients who want gentle, conservative care and a say in their own treatment' },
+      { x: 'Families who want a whole-health approach to dental care' },
+    ] },
+
+    { t: 'h2', x: 'What to expect' },
+    { t: 'ul', items: [
+      { b: 'A consultation', x: 'we ask about your health history, your concerns, and your goals.' },
+      { b: 'A personalized plan', x: 'we recommend only what makes sense for you and explain your options.' },
+      { b: 'Care you control', x: 'you decide what to do and when, with clear information along the way.' },
+    ] },
+    { t: 'cta', x: 'Book a Consultation', call: true },
+
+    { t: 'h2', x: 'Frequently asked questions' },
+    ...faq('Is biological dentistry the same as holistic dentistry?', 'They overlap. Both look at the whole body and favor gentle, conservative care. At The Flossery, we use the term biological dentistry for care that chooses materials and treatments with your whole health in mind.'),
+    ...faq('Do I have to remove my old silver fillings?', 'No. Many patients choose to remove amalgam fillings for esthetic or safety reasons, and we will talk with you about whether it makes sense in your case. If you decide to, we follow our SMART protocol.'),
+    ...faq('Is biocompatibility testing required?', 'No. It is an option for patients who want help choosing materials that suit their body, especially before implants or larger restorative work.'),
+    ...faq('Will I still get regular dental care here?', 'Yes. We offer general and preventive dentistry, cleanings, fillings, and restorations, along with our biological options.'),
+
+    { t: 'h2', x: 'Ready for dental care that looks at the whole you?' },
+    { t: 'cta', x: 'Book a Consultation', call: true },
+  ];
+  SF['Biological Dentistry'] = Object.assign({}, SF['Biological Dentistry'], {
+    slug: 'biological-dentistry',
+    banner: 'Biological Dentistry',
+    h1: 'Biological dentistry in Waltham, MA: dental care that looks at your whole body.',
+    cta: 'Book a Consultation',
+    removed: [], changed: [], quotes: [], blocks: bio, words: words(bio),
+  });
+})();

@@ -123,6 +123,10 @@ window.SEO = {
   "t": "Oral Microbiome Testing in Waltham, MA | The Flossery",
   "d": "The mouth is the gateway to the body, and at The Flossery in Waltham, we are dedicated to helping you achieve optimal oral and overall health. As part of our…"
  },
+ "svc/biological-dentistry": {
+  "t": "Biological Dentistry in Waltham, MA | The Flossery",
+  "d": "Biological dentistry in Waltham, MA: whole-body dental care with biocompatible materials, mercury-safe amalgam removal, ceramic implants and root-cause testing."
+ },
  "svc/personalized-biocompatibility": {
   "t": "Personalized Biocompatibility in Waltham, MA | The Flossery",
   "d": "Every individual is unique. Your care and the products we use should be personalized to you."
