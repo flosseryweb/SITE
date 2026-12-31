@@ -19,6 +19,10 @@
 
   window.V18 = {
     videos: {
+      'svc/biological-dentistry': {
+        eb: 'Video', h: 'Inside The Flossery.',
+        items: [{ f: 'flossery-reel-hq', t: 'A short tour of The Flossery', s: 'Imaging, diagnostics, regenerative technology and your care team' }],
+      },
       'svc/chiropractic-care': {
         eb: 'Video', h: 'Meet Dr. Johnson.',
         items: [{ f: 'chiro-reel', t: 'Chiropractic care with Dr. Katie Johnson', s: 'About 30 seconds · with sound' }],
