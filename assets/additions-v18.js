@@ -21,7 +21,7 @@
     videos: {
       'svc/biological-dentistry': {
         eb: 'Video', h: 'Inside The Flossery.',
-        items: [{ f: 'flossery-reel-hq', t: 'A short tour of The Flossery', s: 'Imaging, diagnostics, regenerative technology and your care team' }],
+        items: [{ f: 'sizzle-reel', t: 'The Flossery welcome reel', s: 'Plays silently as you scroll to it · turn the sound on in the video controls' }],
       },
       'svc/chiropractic-care': {
         eb: 'Video', h: 'Meet Dr. Johnson.',
@@ -298,4 +298,26 @@
     cta: 'Book a Consultation',
     removed: [], changed: [], quotes: [], blocks: bio, words: words(bio),
   });
+})();
+
+/* Welcome reel on the Biological Dentistry page: starts muted (and loops) when it scrolls into view; the viewer turns the sound on
+   in the video controls. A press of pause is respected, and Reduce Motion waits for play. */
+(function () {
+  function wire() {
+    var v = document.querySelector('video[src*="sizzle-reel"]');
+    if (!v || v.getAttribute('data-silent')) return;
+    v.setAttribute('data-silent', '1'); v.muted = true; v.loop = true; v.setAttribute('muted', ''); v.setAttribute('loop', '');
+    var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches, inView = false, manual = false;
+    v.addEventListener('pause', function () { if (inView) manual = true; });
+    v.addEventListener('play', function () { manual = false; });
+    if (!reduced && 'IntersectionObserver' in window) new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        inView = e.isIntersecting;
+        if (inView && !manual) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+        else if (!inView) v.pause();
+      });
+    }, { threshold: 0.4 }).observe(v);
+  }
+  if ('MutationObserver' in window) new MutationObserver(wire).observe(document.documentElement, { childList: true, subtree: true });
+  wire();
 })();
