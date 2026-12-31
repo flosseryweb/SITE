@@ -222,7 +222,7 @@
 })();
 
 /* Biological Dentistry: the overall page, written from the practice's own pages (biocompatibility, SMART amalgam removal,
-   ceramic implants, oral microbiome testing, ozone, PRF, FDOJ, minimally invasive dentistry). No new medical claims. */
+   ceramic implants, oral microbiome testing, ozone, regenerative dentistry, FDOJ, minimally invasive dentistry). No new medical claims. */
 (function () {
   const SF = window.SERVICES_FULL = window.SERVICES_FULL || {};
   const words = bl => bl.reduce((n, b) => n + (b.items ? b.items.map(i => (i.b || '') + ' ' + i.x).join(' ') : (b.b || '') + ' ' + (b.x || '')).split(/\s+/).filter(Boolean).length, 0);
@@ -250,7 +250,7 @@
       { b: 'Ceramic (zirconia) implants', x: 'a metal-free option for replacing missing teeth, which matches natural tooth color and attracts less plaque.' },
       { b: 'Oral microbiome testing', x: 'a simple saliva test that measures the bacteria in your mouth so we can personalize your home care and your treatment.' },
       { b: 'Ozone therapy', x: 'used alongside treatment to disinfect and support healing, for example before a filling or after an extraction.' },
-      { b: 'PRF and regenerative dentistry', x: 'healing support made from your own blood, used in extractions, implants, and other procedures.' },
+      { b: 'Regenerative dentistry', x: 'regenerative healing support that works with your body’s own repair process, used with extractions, implants, and other procedures.' },
       { b: 'FDOJ evaluation and care', x: 'we use 3D imaging to look for areas of unhealed jawbone, often where a tooth was removed, and clean them out with a biological protocol.' },
       { b: 'Minimally invasive care', x: 'prevention, re-mineralization, and conservative repairs that keep as much healthy tooth as possible.' },
     ] },
