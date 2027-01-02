@@ -321,3 +321,66 @@
   if ('MutationObserver' in window) new MutationObserver(wire).observe(document.documentElement, { childList: true, subtree: true });
   wire();
 })();
+
+/* Oral Mucositis: written from the practice's own photobiomodulation and head-and-neck cancer pages plus published
+   MASCC/ISOO guidance. No claims about outcomes; no treatment promises. */
+(function () {
+  const SF = window.SERVICES_FULL = window.SERVICES_FULL || {};
+  const words = bl => bl.reduce((n, b) => n + (b.items ? b.items.map(i => (i.b || '') + ' ' + i.x).join(' ') : (b.b || '') + ' ' + (b.x || '')).split(/\s+/).filter(Boolean).length, 0);
+  const faq = (q, a) => [{ t: 'h3', x: q }, { t: 'p', x: a }];
+  const muc = [
+    { t: 'p', x: 'Oral mucositis is painful inflammation and sores in the lining of the mouth. It is a common side effect of **radiation to the head and neck, chemotherapy, and stem cell transplant.** At The Flossery, we help cancer patients protect their mouths before, during, and after treatment.' },
+
+    { t: 'h2', x: 'What is oral mucositis?' },
+    { t: 'p', x: 'Cancer treatments work by targeting fast-growing cells. The cells that line the mouth also renew quickly, so they can be affected too. The lining becomes red and sore, and ulcers can form.' },
+    { t: 'ul', items: [
+      { b: 'Pain', x: 'from mild soreness to pain that makes eating, drinking, and speaking difficult.' },
+      { b: 'Mouth sores', x: 'on the cheeks, tongue, lips, gums, or the floor of the mouth.' },
+      { b: 'Dry mouth and taste changes', x: 'which often come along with it.' },
+      { b: 'Higher risk of infection', x: 'because the lining of the mouth protects you from bacteria.' },
+    ] },
+    { t: 'p', x: 'Severe mucositis can make it hard to eat and can interrupt cancer treatment, so prevention and early care matter.' },
+
+    { t: 'h2', x: 'Photobiomodulation for oral mucositis' },
+    { t: 'p', x: 'Photobiomodulation (PBM) is a painless, low-level laser light therapy. International oral-care guidelines from MASCC/ISOO (the Multinational Association of Supportive Care in Cancer and the International Society of Oral Oncology) recommend photobiomodulation to **help prevent oral mucositis** in people receiving head and neck radiation, and in people receiving stem cell transplants. We already use photobiomodulation at The Flossery to support healing and comfort, and we can talk with you and your oncology team about whether it fits your care.' },
+    { t: 'link', x: 'Photobiomodulation Therapy', to: 'Photobiomodulation Therapy' },
+
+    { t: 'h2', x: 'How we support you' },
+    { t: 'ul', items: [
+      { b: 'A dental exam before cancer treatment', x: 'ideally before radiation begins, so we can treat problem teeth and gum disease while your mouth is healthy.' },
+      { b: 'Coordination with your oncology team', x: 'we work alongside your doctors so your dental care fits your treatment plan.' },
+      { b: 'Gentle home-care guidance', x: 'a soft toothbrush, mild rinses, and a routine that keeps your mouth clean without irritating it.' },
+      { b: 'Dry mouth support', x: 'ways to keep your mouth comfortable and protect your teeth.' },
+      { b: 'Low-level laser therapy', x: 'photobiomodulation for comfort and healing, when appropriate for you.' },
+      { b: 'Ongoing check-ins', x: 'continued care during and after treatment, including for your jawbone and teeth.' },
+    ] },
+    { t: 'link', x: 'Head and Neck Cancer Patients', to: 'Head and Neck Cancer Patients' },
+
+    { t: 'h2', x: 'Who may benefit' },
+    { t: 'ul', items: [
+      { x: 'People about to start radiation therapy for head and neck cancer' },
+      { x: 'People preparing for a stem cell or bone marrow transplant' },
+      { x: 'People already having mouth soreness or sores during cancer treatment' },
+      { x: 'Caregivers who want to know how to help protect a loved one’s mouth' },
+    ] },
+    { t: 'cta', x: 'Book a Consultation', call: true },
+
+    { t: 'h2', x: 'Frequently asked questions' },
+    ...faq('Is oral mucositis the same as canker sores?', 'No. Canker sores are small, common sores that appear on their own. Oral mucositis is a wider inflammation of the mouth lining caused by cancer treatment, and it is usually more painful and more extensive.'),
+    ...faq('When should I see a dentist?', 'Ideally before cancer treatment starts, so any dental problems can be treated first. If treatment has already begun, call us anyway. We can still help.'),
+    ...faq('Is photobiomodulation painful?', 'No. It uses a gentle, low-level light and most people feel little or nothing.'),
+    ...faq('Will photobiomodulation prevent mucositis completely?', 'We cannot promise that. Guidelines recommend it to help prevent mucositis in certain groups of patients, and results vary from person to person. We will talk with you and your oncology team about what is right for you.'),
+    ...faq('Do I need a referral?', 'No, you can call us directly. With your permission, we are happy to coordinate with your oncology team.'),
+
+    { t: 'h2', x: 'Protect your mouth during cancer treatment' },
+    { t: 'p', x: 'This page is general information and not medical advice. Always follow the guidance of your oncology team.' },
+    { t: 'cta', x: 'Book a Consultation', call: true },
+  ];
+  SF['Oral Mucositis'] = Object.assign({}, SF['Oral Mucositis'], {
+    slug: 'oral-mucositis',
+    banner: 'Oral Mucositis',
+    h1: 'Oral mucositis care in Waltham, MA: protecting your mouth during cancer treatment.',
+    cta: 'Book a Consultation',
+    removed: [], changed: [], quotes: [], blocks: muc, words: words(muc),
+  });
+})();

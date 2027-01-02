@@ -127,6 +127,10 @@ window.SEO = {
   "t": "Biological Dentistry in Waltham, MA | The Flossery",
   "d": "Biological dentistry in Waltham, MA: whole-body dental care with biocompatible materials, mercury-safe amalgam removal, ceramic implants and root-cause testing."
  },
+ "svc/oral-mucositis": {
+  "t": "Oral Mucositis Care in Waltham, MA | The Flossery",
+  "d": "Oral mucositis care for cancer patients in Waltham, MA: dental support and photobiomodulation before and during head and neck radiation or stem cell transplant."
+ },
  "svc/personalized-biocompatibility": {
   "t": "Personalized Biocompatibility in Waltham, MA | The Flossery",
   "d": "Every individual is unique. Your care and the products we use should be personalized to you."

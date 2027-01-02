@@ -59,7 +59,7 @@ window.BRIEF = {
         { name: 'Oral Microbiome Testing', items: ['Oral Microbiome Testing'] },
         { name: 'Biocompatibility Testing', items: ['Personalized Biocompatibility'] },
         { name: 'Regenerative Dentistry', items: ['Regenerative Dentistry', 'FDOJ (Fatty Degeneration of the Jaw)'] },
-        { name: 'Whole-Body Wellness', items: ['Chiropractic Care', 'Photobiomodulation Therapy', 'Regenerative Aesthetics', 'Head and Neck Cancer Patients', 'Dental Care for MAST Cell Patients'], note: 'Wellness services, offered alongside dental care.' },
+        { name: 'Whole-Body Wellness', items: ['Chiropractic Care', 'Photobiomodulation Therapy', 'Regenerative Aesthetics', 'Head and Neck Cancer Patients', 'Oral Mucositis', 'Dental Care for MAST Cell Patients'], note: 'Wellness services, offered alongside dental care.' },
       ] },
   ],
   nav: [

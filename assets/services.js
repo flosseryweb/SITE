@@ -129,6 +129,10 @@ window.SERVICES = {
   "slug": "biological-dentistry",
   "text": "Biological dentistry looks at your whole body, not just your teeth. Learn how we use biocompatible materials, testing and gentle, minimally invasive care in Waltham, MA."
  },
+ "Oral Mucositis": {
+  "slug": "oral-mucositis",
+  "text": "Oral mucositis care for cancer patients in Waltham, MA. Protect your mouth before and during radiation, chemotherapy or stem cell transplant, including photobiomodulation."
+ },
  "Regenerative Aesthetics": {
   "slug": "regenerative-aesthetics",
   "text": "At The Flossery, we believe true aesthetics should support the body's natural ability to heal, regenerate, and age gracefully."
